@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi lista de cumple 🎀</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Dancing+Script:wght@600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 Poppins,sans-serif;color:#4A3B5C;min-height:100vh;
+ background:#FBF4FF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg opacity='.55'%3E%3Cg transform='translate(30 40)'%3E%3Ccircle r='9' cx='0' cy='-9' fill='%23F7B6C8'/%3E%3Ccircle r='9' cx='9' cy='0' fill='%23F7B6C8'/%3E%3Ccircle r='9' cx='0' cy='9' fill='%23F7B6C8'/%3E%3Ccircle r='9' cx='-9' cy='0' fill='%23F7B6C8'/%3E%3Ccircle r='5' fill='%23FFE07A'/%3E%3C/g%3E%3Cg transform='translate(160 120)'%3E%3Ccircle r='8' cx='0' cy='-8' fill='%23C9B6F2'/%3E%3Ccircle r='8' cx='8' cy='0' fill='%23C9B6F2'/%3E%3Ccircle r='8' cx='0' cy='8' fill='%23C9B6F2'/%3E%3Ccircle r='8' cx='-8' cy='0' fill='%23C9B6F2'/%3E%3Ccircle r='4' fill='%23FFF3B0'/%3E%3C/g%3E%3Cg transform='translate(80 190)'%3E%3Ccircle r='7' cx='0' cy='-7' fill='%23A8D8F0'/%3E%3Ccircle r='7' cx='7' cy='0' fill='%23A8D8F0'/%3E%3Ccircle r='7' cx='0' cy='7' fill='%23A8D8F0'/%3E%3Ccircle r='7' cx='-7' cy='0' fill='%23A8D8F0'/%3E%3Ccircle r='4' fill='%23FFE07A'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+main{max-width:560px;margin:0 auto;padding:32px 18px 60px}
+main{max-width:560px;margin:0 auto;padding:30px 18px 120px}
+.k{font-family:'Dancing Script',cursive;font-size:36px;color:#A86CC4;margin:0;transform:rotate(-3deg)}
+h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:44px;line-height:1.05;margin:2px 0 14px;color:#3E2F52}
+.speech{font-size:19px;font-weight:500;color:#6E5488;margin:0 0 22px}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 26px}
+.note{padding:18px 16px 16px;box-shadow:0 8px 18px rgba(140,100,170,.16);position:relative}
+.note:before{content:'';position:absolute;top:-10px;left:30%;width:40%;height:20px;background:rgba(217,201,245,.8)}
+.note small{display:block;font-weight:600;font-size:14px}
+.note b{display:block;font-family:'Playfair Display',serif;font-size:26px;line-height:1.1;margin-top:4px}
+.n1{background:#FFF1B8;transform:rotate(-3deg)}.n1 small{color:#9A7A2C}
+.n2{background:#FBDDE6;transform:rotate(3deg)}.n2 small{color:#B0607A}
+.n3{background:#DCEBFA;transform:rotate(-1.5deg);grid-column:1/-1;width:75%;justify-self:center}.n3 small{color:#4F7FA8}
+.n3 i{display:block;font-style:normal;font-size:14px;color:#5B6F86}
+.info{background:#fff;border-radius:22px;padding:16px 18px;color:#6E5488;font-size:15.5px;box-shadow:0 8px 24px rgba(150,110,190,.12);margin:0 0 22px}
+.info p{margin:4px 0}
+button{font:600 17px Poppins,sans-serif;border:0;border-radius:999px;padding:13px 22px;min-height:48px;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid #6E4C91;outline-offset:2px}
+.big{display:block;width:100%;background:#B98AD9;color:#fff;box-shadow:0 10px 22px rgba(150,100,190,.3)}
+.card{background:#fff;border-radius:26px;padding:18px 16px 16px;margin:0 0 16px;box-shadow:0 8px 24px rgba(150,110,190,.14)}
+.card h2{font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:26px;margin:0;color:#3E2F52}
+.card .s{font-size:15px;color:#7A5E96;margin:2px 0 12px}
+.ops{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 0 12px}
+.op{width:31%;min-width:96px;text-align:center}
+.ops.two .op{width:40%}
+.c{aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 6px 16px rgba(140,100,170,.22);background:#F3EEF7;display:flex;align-items:center;justify-content:center}
+.c img{width:100%;height:100%;object-fit:cover}
+.op .b{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#C48BD8;font-weight:600;margin-top:6px}
+.op .nm{font-size:13.5px;font-weight:500;line-height:1.25}
+.ico{font-size:52px;width:110px;height:110px;margin:0 auto 12px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.q{font-size:14px;color:#8C6FA8}
+.pick{background:#F1E6FA;color:#7B4FA0}
+.pick[aria-pressed=true]{background:#B98AD9;color:#fff}
+.done{display:inline-block;background:#EAF6EE;color:#3E7A50;border-radius:999px;padding:11px 18px;font-weight:600;font-size:15px}
+.full{background:#F3EEF7;color:#9A8AAC}
+.card.off{opacity:.7}
+.undo{background:none;color:#8C6FA8;text-decoration:underline;padding:8px 6px;font-weight:500;font-size:15px;min-height:40px}
+label.l{display:block;font-family:'Playfair Display',serif;font-style:italic;font-size:24px;font-weight:600;margin:24px 0 8px;color:#3E2F52}
+textarea{width:100%;min-height:110px;border:2px solid #E3D3F0;border-radius:20px;padding:14px;font:16px Poppins,sans-serif;color:#4A3B5C;background:#fff;resize:vertical}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 18px 18px;background:linear-gradient(rgba(251,244,255,0),#FBF4FF 35%)}
+.bar div{max-width:560px;margin:0 auto}
+.msg{text-align:center;color:#8C6FA8;margin:14px 0;font-size:15px}
+.back{background:none;color:#8C6FA8;padding:6px 0;min-height:40px;font-weight:500;font-size:15px}
+.thanks{text-align:center;padding-top:60px}
+.thanks .e{font-size:70px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main id="inicio">
+  <p class="k">psst… se acerca</p>
+  <h1>mi cumpleaños 🎂</h1>
+  <p class="speech">Como siempre me preguntáis qué quiero… ¡aquí os dejo algunas pistas! 🎀<br>Cositas cómodas y bonitas que me encantan 💕</p>
+  <div class="notes">
+    <div class="note n1"><small>mis tallas ✏️</small><b>Pantalón<br>40 – 41</b></div>
+    <div class="note n2"><small>y de pie… 👠</small><b>Zapato<br>40,5</b></div>
+    <div class="note n3"><small>y de cazadora… 🧥</small><b>M o L</b><i>según lo oversize que sea</i></div>
+  </div>
+  <div class="info">
+    <p>🎁 Marca lo que me vas a regalar para que no se repita.</p>
+    <p>🤫 Es anónimo: nadie (ni yo) sabe quién reservó qué.</p>
+    <p>👀 Los AirPods solo los regala una persona; lo demás, hasta 3.</p>
+  </div>
+  <button class="big" id="go">Ver mi lista y reservar ✨</button>
+</main>
+
+<main id="lista" hidden>
+  <button class="back" id="volver">← volver</button>
+  <p class="k">elige con cariño</p>
+  <h1>reserva tu regalo 🎁</h1>
+  <div id="cards"><p class="msg" id="load">Cargando la lista…</p></div>
+  <label class="l" for="com">¿Me dejas un mensajito? 💌</label>
+  <textarea id="com" placeholder="Opcional. También es anónimo."></textarea>
+  <p class="msg" id="aviso" hidden></p>
+  <div class="bar"><div><button class="big" id="enviar">Enviar 💜</button></div></div>
+</main>
+
+<main id="gracias" hidden class="thanks">
+  <div class="e">💜</div>
+  <h1>¡gracias!</h1>
+  <p class="speech" id="gtxt">Tu reserva está hecha y nadie sabrá que has sido tú. ¡Nos vemos en el cumple! 🎂</p>
+  <button class="big" id="otra">Ver la lista otra vez</button>
+</main>
+
+<script>
+{
+  const API = 'https://script.google.com/macros/s/AKfycbxy-A1Mq0iPixXgkDjo1mzrz4rlLwXmT6hDWcuy_8SA7EBB6kIFrhU_ouOeb1M-dTQ/exec';
+  const post = b => fetch(API, {method: 'POST', credentials: 'omit', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(b)}).then(r => r.json());
+  const $ = id => document.getElementById(id);
+  let token, sel = new Set(), D = null;
+  try { token = localStorage.getItem('cumple-token') || (Math.random().toString(36).slice(2) + Date.now().toString(36)); localStorage.setItem('cumple-token', token); }
+  catch (e) { token = Math.random().toString(36).slice(2) + Date.now().toString(36); }
+
+  function show(v) { ['inicio', 'lista', 'gracias'].forEach(x => $(x).hidden = x !== v); scrollTo(0, 0); }
+  function el(t, c, txt) { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; }
+  function aviso(t) { const a = $('aviso'); a.textContent = t; a.hidden = !t; }
+
+  function render() {
+    const box = $('cards'); box.textContent = '';
+    D.regalos.forEach(g => {
+      const st = D.estado.find(x => x.id === g.id);
+      const c = el('div', 'card' + (st.quedan <= 0 && !st.mio ? ' off' : ''));
+      c.append(el('h2', '', g.t), el('p', 's', g.s));
+      if (g.op) {
+        const ops = el('div', 'ops' + (g.op.length === 2 ? ' two' : ''));
+        g.op.forEach(o => { const d = el('div', 'op'), ci = el('div', 'c'), im = el('img');
+          im.src = 'img/' + o[0] + '.jpg'; im.alt = o[1] + ' ' + o[2]; ci.append(im);
+          d.append(ci, el('div', 'b', o[1]), el('div', 'nm', o[2])); ops.append(d); });
+        c.append(ops);
+      } else c.append(el('div', 'c ico', g.ico));
+      const row = el('div', 'row');
+      if (st.mio) {
+        row.append(el('span', 'done', 'Lo has reservado tú ✔'));
+        const u = el('button', 'undo', 'Deshacer'); u.onclick = () => { u.disabled = true;
+          post({accion: 'deshacer', id: g.id, token}).then(r => { D.estado = r.estado; render(); }).catch(fallo); };
+        row.append(u);
+      } else if (st.quedan <= 0) {
+        row.append(el('span', 'done full', g.max === 1 ? 'Ya está reservado ✔' : 'Completo ✔'));
+      } else {
+        const b = el('button', 'pick', sel.has(g.id) ? '¡Lo regalo yo! ✔' : 'Lo regalo yo 🎁');
+        b.setAttribute('aria-pressed', sel.has(g.id));
+        b.onclick = () => { sel.has(g.id) ? sel.delete(g.id) : sel.add(g.id); aviso(''); render(); };
+        row.append(b, el('span', 'q', g.max === 1 ? 'Solo 1 persona' : 'Quedan ' + st.quedan + ' de ' + g.max));
+      }
+      c.append(row); box.append(c);
+    });
+  }
+  function fallo() { aviso('No se pudo guardar. Prueba otra vez en un momento.'); $('enviar').disabled = false; $('enviar').textContent = 'Enviar 💜'; }
+  function cargar() {
+    fetch(API + '?api=1&token=' + encodeURIComponent(token), {credentials: 'omit'}).then(r => r.json())
+      .then(d => { D = d; [...sel].forEach(id => { const s = d.estado.find(x => x.id === id); if (!s || s.quedan <= 0 || s.mio) sel.delete(id); }); render(); })
+      .catch(() => { $('cards').textContent = ''; $('cards').append(el('p', 'msg', 'No se pudo cargar. Recarga la página.')); });
+  }
+  $('go').onclick = () => { show('lista'); };
+  $('volver').onclick = () => show('inicio');
+  $('otra').onclick = () => { show('lista'); };
+  $('enviar').onclick = () => {
+    const com = $('com').value.trim();
+    if (!sel.size && !com) { aviso('Marca al menos un regalo o escríbeme un mensajito 💌'); return; }
+    const b = $('enviar'); b.disabled = true; b.textContent = 'Enviando…';
+    post({accion: 'enviar', ids: [...sel], comentario: com, token}).then(r => {
+      b.disabled = false; b.textContent = 'Enviar 💜'; D.estado = r.estado;
+      if (r.llenos && r.llenos.length) r.llenos.forEach(id => sel.delete(id));
+      if (!r.ok) { aviso('Vaya, alguien se te adelantó con eso 🙈 Elige otra cosa.'); render(); return; }
+      sel.clear(); $('com').value = ''; render();
+      $('gtxt').textContent = r.reservados.length ? 'Tu reserva está hecha y nadie sabrá que has sido tú. ¡Nos vemos en el cumple! 🎂' : 'Me ha llegado tu mensajito. ¡Nos vemos en el cumple! 🎂';
+      if (r.llenos && r.llenos.length) $('gtxt').textContent += ' (Una de las cosas que marcaste se completó justo antes, así que esa no se ha guardado.)';
+      show('gracias');
+    }).catch(fallo);
+  };
+  cargar();
+}
+</script>
+</body>
+</html>
