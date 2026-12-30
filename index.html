@@ -72,7 +72,7 @@ textarea{width:100%;min-height:110px;border:2px solid #E3D3F0;border-radius:20px
   <div class="info">
     <p>🎁 Marca lo que me vas a regalar para que no se repita.</p>
     <p>🤫 Es anónimo: nadie (ni yo) sabe quién reservó qué.</p>
-    <p>👀 Los AirPods solo los regala una persona; lo demás, hasta 3.</p>
+    <p>👀 Cada regalo tiene sus cupos: cuando se acaban, ya no se puede reservar.</p>
   </div>
   <button class="big" id="go">Ver mi lista y reservar ✨</button>
 </main>
@@ -133,7 +133,7 @@ textarea{width:100%;min-height:110px;border:2px solid #E3D3F0;border-radius:20px
         const b = el('button', 'pick', sel.has(g.id) ? '¡Lo regalo yo! ✔' : 'Lo regalo yo 🎁');
         b.setAttribute('aria-pressed', sel.has(g.id));
         b.onclick = () => { sel.has(g.id) ? sel.delete(g.id) : sel.add(g.id); aviso(''); render(); };
-        row.append(b, el('span', 'q', g.max === 1 ? 'Solo 1 persona' : 'Quedan ' + st.quedan + ' de ' + g.max));
+        row.append(b, el('span', 'q', st.quedan === 1 ? 'Queda 1' : 'Quedan ' + st.quedan));
       }
       c.append(row); box.append(c);
     });
